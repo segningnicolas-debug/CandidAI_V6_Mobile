@@ -5,7 +5,7 @@ Application Streamlit pensée pour être hébergée en ligne et ouverte depuis u
 1. Importer un CV PDF.
 2. Rechercher automatiquement des offres.
 3. Trier par score.
-4. Préparer les messages signés « SE GNING Nicolas ».
+4. Préparer les messages signés « cordialement ».
 5. Ouvrir l'offre avec « Envoyer » et finaliser sur la plateforme.
 6. Suivre les candidatures.
 
